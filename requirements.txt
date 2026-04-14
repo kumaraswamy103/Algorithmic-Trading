@@ -1,0 +1,25 @@
+# ──────────────────────────────────────────────────────
+# requirements.txt
+# Algorithmic Trading using Time-Based Stock Prediction
+# ──────────────────────────────────────────────────────
+
+# Data collection
+yfinance>=0.2.40
+
+# Data manipulation
+numpy>=1.24
+pandas>=2.0
+
+# Machine learning
+scikit-learn>=1.4
+
+# Web app
+streamlit>=1.35
+
+# Visualisation
+matplotlib>=3.8
+seaborn>=0.13
+
+# Optional — deep learning (LSTM)
+# Uncomment the line below if you want to use the LSTM tab:
+# tensorflow>=2.15
